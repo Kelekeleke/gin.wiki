@@ -1,0 +1,25 @@
+|-
+| [[ Google Fonts: Vietnamese ]] (135/135)  || style='text-align:right'  | {{bartable|100|%|2||background:green}}
+|-
+| [[ Danish Accents ]] (0/0)  || style='text-align:right'  | {{bartable|100|%|2||background:green}}
+|-
+| [[ Google Fonts: Greek Expert ]] (219/533)  || style='text-align:right'  | {{bartable|41.088180112570356|%|2||background:green}}
+|-
+| [[ Google Fonts: Greek Plus ]] (219/533)  || style='text-align:right'  | {{bartable|41.088180112570356|%|2||background:green}}
+|-
+| [[ Adobe Latin 4 ]] (589/614)  || style='text-align:right'  | {{bartable|95.92833876221498|%|2||background:green}}
+|-
+| [[ Full Polish Alphabet ]] (0/0)  || style='text-align:right'  | {{bartable|100|%|2||background:green}}
+|-
+| [[ Western European ]] (56/56)  || style='text-align:right'  | {{bartable|100|%|2||background:green}}
+|-
+| [[ Adobe Latin 5 ]] (636/1002)  || style='text-align:right'  | {{bartable|63.47305389221557|%|2||background:green}}
+|-
+| [[ Slovak Accents ]] (0/0)  || style='text-align:right'  | {{bartable|100|%|2||background:green}}
+|-
+| [[ Google Fonts: Cyrillic Pro ]] (460/464)  || style='text-align:right'  | {{bartable|99.13793103448276|%|2||background:green}}
+|-
+| [[ Full Danish Alphabet ]] (0/0)  || style='text-align:right'  | {{bartable|100|%|2||background:green}}
+|-
+| [[ Adobe Latin 1 ]] (229/229)  || style='text-align:right'  | {{bartable|100|%|2||background:green}}
+|}
